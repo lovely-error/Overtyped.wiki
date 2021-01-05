@@ -6,9 +6,9 @@ You will be most productive if you would use a concept of possible worlds from m
 Let me guide you through. Each program consists of states, where each consecutive state caused by a mutation of the previous state.
 This form a set of states, over which and by quantifying over them and applying predicate expressions to ensure properties.
 
-@Constrained is ∀ over all states of a variable
-@Stateful is ∀ & ∃ over all states of a variable
-@Modal is ∃ over some states, with implication
+`@Constrained is ∀ over all states of a variable`
+`@Stateful is ∀ & ∃ over all states of a variable`
+`@Modal is ∃ over some states, with implication`
 
 This library provides 5 entities at your disposal:
 1. `@Unique` that can be used only once. A move-only value essentially
