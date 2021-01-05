@@ -1,7 +1,14 @@
 Welcome to the Fractanoos wiki!
 
-Swift's property wrappers enable many useful features and one of it is the ability to put a dependent typing into the language without the need for writing many new adapter types. The rule is simple: The coupling is lower the - the developer is happier. Although this library is useful, there are limitations that stem from current limitations of the language, namely: the design of the property wrappers.
-The biggest limitation I see is that wrappers cannot be applied to types (only values).
+Swift's property wrappers enable many useful features and one of it is the ability to put a refinement typing into the language without the need for writing many new adapter types.
+
+You will be most productive if you would use a concept of possible worlds from modal logic to understand exposed features of this library.
+Let me guide you through. Each program consists of states, where each consecutive state caused by a mutation of the previous state.
+This form a set of states, over which and by quantifying over them and applying predicate expressions to ensure properties.
+
+@Constrained is ∀ over all states of a variable
+@Stateful is ∀ & ∃ over all states of a variable
+@Modal is ∃ over some states, with implication
 
 This library provides 5 entities at your disposal:
 1. `@Unique` that can be used only once. A move-only value essentially
