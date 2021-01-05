@@ -7,7 +7,9 @@ Let me guide you through. Each program consists of states, where each consecutiv
 This form a set of states, over which and by quantifying over them and applying predicate expressions to ensure properties.
 
 `@Constrained is ∀ over all states of a variable`
+
 `@Stateful is ∀ & ∃ over all states of a variable`
+
 `@Modal is ∃ over some states, with implication`
 
 This library provides 5 entities at your disposal:
